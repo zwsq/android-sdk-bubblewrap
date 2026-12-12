@@ -1,0 +1,9 @@
+build-tools;36.1.0
+build-tools;35.0.1
+platforms;android-36
+platforms;android-35
+platform-tools
+extras;android;m2repository
+extras;google;google_play_services
+extras;google;m2repository
+add-ons;addon-google_apis-google-24
